@@ -1,0 +1,14 @@
+{
+  "name": "aqua-resilience-ussd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Africa's Talking-compatible USSD demo for water-aware crop planting advice in Uganda",
+  "scripts": {
+    "start": "node server.js",
+    "simulate": "node simulator.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

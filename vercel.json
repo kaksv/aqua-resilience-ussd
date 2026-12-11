@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/ussd.js": {
+      "maxDuration": 10
+    }
+  }
+}
